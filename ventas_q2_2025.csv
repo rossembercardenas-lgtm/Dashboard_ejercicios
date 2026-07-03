@@ -1,0 +1,36 @@
+fecha,producto,categoria,region,vendedor,unidades_vendidas,precio_unitario,ingreso_total,costo_total,ganancia
+2025-04-02,Smartphone Galaxy Z6,Telefonía,Bogotá,Carlos Ramírez,25,3800000,95000000,71250000,23750000
+2025-04-04,Laptop Pro X15,Computadores,Medellín,Ana Torres,8,4200000,33600000,26880000,6720000
+2025-04-07,Auriculares BT SoundMax,Accesorios,Cali,Diego Herrera,70,180000,12600000,6300000,6300000
+2025-04-09,Tablet Pro 11,Tablets,Barranquilla,Laura Mendoza,14,2400000,33600000,25200000,8400000
+2025-04-12,Monitor UltraWide 34,Monitores,Bogotá,Carlos Ramírez,11,1500000,16500000,13200000,3300000
+2025-04-14,Teclado Mecánico RGB,Accesorios,Medellín,Ana Torres,42,320000,13440000,6720000,6720000
+2025-04-17,Disco SSD 2TB,Almacenamiento,Cali,Diego Herrera,28,380000,10640000,7448000,3192000
+2025-04-19,Smartphone Galaxy Z6,Telefonía,Barranquilla,Laura Mendoza,16,3800000,60800000,45600000,15200000
+2025-04-22,Impresora LaserColor,Impresoras,Bogotá,Carlos Ramírez,7,890000,6230000,4672500,1557500
+2025-04-24,Laptop Pro X15,Computadores,Cali,Ana Torres,5,4200000,21000000,16800000,4200000
+2025-04-27,Mouse Ergonómico Pro,Accesorios,Medellín,Diego Herrera,55,95000,5225000,2612500,2612500
+2025-04-30,Cámara Web 4K,Accesorios,Barranquilla,Laura Mendoza,22,250000,5500000,3300000,2200000
+2025-05-03,Tablet Pro 11,Tablets,Bogotá,Carlos Ramírez,9,2400000,21600000,16200000,5400000
+2025-05-05,Auriculares BT SoundMax,Accesorios,Cali,Ana Torres,48,180000,8640000,4320000,4320000
+2025-05-08,Smartphone Galaxy Z6,Telefonía,Medellín,Diego Herrera,20,3800000,76000000,57000000,19000000
+2025-05-10,Laptop Pro X15,Computadores,Barranquilla,Laura Mendoza,6,4200000,25200000,20160000,5040000
+2025-05-13,Monitor UltraWide 34,Monitores,Bogotá,Carlos Ramírez,13,1500000,19500000,15600000,3900000
+2025-05-15,Disco SSD 2TB,Almacenamiento,Cali,Ana Torres,25,380000,9500000,6650000,2850000
+2025-05-18,Teclado Mecánico RGB,Accesorios,Medellín,Diego Herrera,38,320000,12160000,6080000,6080000
+2025-05-21,Smartphone Galaxy Z6,Telefonía,Bogotá,Laura Mendoza,28,3800000,106400000,79800000,26600000
+2025-05-23,Impresora LaserColor,Impresoras,Barranquilla,Carlos Ramírez,5,890000,4450000,3337500,1112500
+2025-05-26,Laptop Pro X15,Computadores,Medellín,Ana Torres,9,4200000,37800000,30240000,7560000
+2025-05-28,Mouse Ergonómico Pro,Accesorios,Cali,Diego Herrera,60,95000,5700000,2850000,2850000
+2025-06-01,Cámara Web 4K,Accesorios,Bogotá,Laura Mendoza,30,250000,7500000,4500000,3000000
+2025-06-03,Smartphone Galaxy Z6,Telefonía,Medellín,Carlos Ramírez,30,3800000,114000000,85500000,28500000
+2025-06-06,Tablet Pro 11,Tablets,Cali,Ana Torres,11,2400000,26400000,19800000,6600000
+2025-06-09,Auriculares BT SoundMax,Accesorios,Barranquilla,Diego Herrera,65,180000,11700000,5850000,5850000
+2025-06-11,Monitor UltraWide 34,Monitores,Bogotá,Laura Mendoza,15,1500000,22500000,18000000,4500000
+2025-06-14,Disco SSD 2TB,Almacenamiento,Medellín,Carlos Ramírez,35,380000,13300000,9310000,3990000
+2025-06-17,Laptop Pro X15,Computadores,Cali,Ana Torres,7,4200000,29400000,23520000,5880000
+2025-06-19,Teclado Mecánico RGB,Accesorios,Bogotá,Diego Herrera,45,320000,14400000,7200000,7200000
+2025-06-22,Smartphone Galaxy Z6,Telefonía,Barranquilla,Laura Mendoza,24,3800000,91200000,68400000,22800000
+2025-06-25,Impresora LaserColor,Impresoras,Medellín,Carlos Ramírez,8,890000,7120000,5340000,1780000
+2025-06-27,Mouse Ergonómico Pro,Accesorios,Cali,Ana Torres,42,95000,3990000,1995000,1995000
+2025-06-30,Cámara Web 4K,Accesorios,Bogotá,Diego Herrera,28,250000,7000000,4200000,2800000
